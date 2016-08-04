@@ -1,6 +1,6 @@
 # Bem vindo à WIKI do Projeto.
 
-1. baby steps
+1. [baby steps](https://github.com/mentux/ecommerce/wiki/baby-steps)
 2. **php** - o que você precisa
 3. **composer** - o que você precisa
 4. **tips and tricks** - variáveis de ambiente
