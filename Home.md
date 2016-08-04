@@ -1,2 +1,8 @@
 # Bem vindo à WIKI do Projeto.
 
+1. baby steps
+2. **php** - o que você precisa
+3. **composer** - o que você precisa
+4. **tips and tricks** - variáveis de ambiente
+5. **laravel** - o que você precisa
+6. **git** - o que você precisa
